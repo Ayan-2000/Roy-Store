@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Your Cart</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Your Cart</h1>
+  <p>Items in cart: <%= cart.length %></p>
+  <% if (cart.length === 0) { %>
+    <p>Cart is empty.</p>
+  <% } else { %>
+    <ul>
+      <% cart.forEach((item, idx) => { %>
+        <li>
+          <strong><%= item.name %></strong> - ₹<%= item.price %>
+          <form method="POST" action="/remove-from-cart" style="display:inline">
+            <input type="hidden" name="index" value="<%= idx %>">
+            <button type="submit">Remove</button>
+          </form>
+        </li>
+      <% }) %>
+    </ul>
+  <% } %>
+  <a href="/">Back to Shop</a>
+</body>
+</html>

@@ -1,0 +1,102 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #81ecec, #fd79a8);
+  color: #2d3436;
+  margin: 0; padding: 0;
+  justify-content: center;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em;
+  justify-content: center;
+  margin-top: 2em;
+}
+
+.product-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 6px #dfe6e9;
+  padding: 1em;
+  margin: 1em;
+  width: 220px;
+  text-align: center;
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.product-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.5em;
+}
+
+.product-info {
+  margin-bottom: 0.5em;
+}
+
+.product-name {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 0.2em;
+}
+
+.product-price {
+  color: #00b894;
+  font-size: 1.1em;
+  font-weight: 500;
+}
+.header {
+  background: #6c5ce7;
+  color: white;
+  padding: 1em;
+  text-align: center;
+}
+.products {
+  display: flex; gap: 2em; justify-content: center; flex-wrap: wrap;
+}
+.product-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 6px #dfe6e9;
+  padding: 1em;
+  margin: 1em;
+  width: 200px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+.product-card:hover {
+  transform: scale(1.06);
+  box-shadow: 0 2px 16px #a29bfe;
+}
+button {
+  background: #00b894;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  cursor: pointer;
+  margin-top: 0.5em;
+}
+button:hover {
+  background: #fd79a8;
+}
+.cart-link {
+  background: #a29bfe;
+  color: white;
+  border-radius: 6px;
+  padding: 0.5em 1em;
+  text-decoration: none;
+  float: right;
+}
+.product-image {
+  width: 200px;      
+  aspect-ratio: 1/1; 
+  object-fit: cover; 
+}
